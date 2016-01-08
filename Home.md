@@ -1,1 +1,1 @@
-Welcome to the bolg wiki!
+啊呜
